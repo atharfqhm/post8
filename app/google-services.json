@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "569943030414",
+    "firebase_url": "https://dbpmob-2e241-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dbpmob-2e241",
+    "storage_bucket": "dbpmob-2e241.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569943030414:android:754711f2a964362b6ae7df",
+        "android_client_info": {
+          "package_name": "com.athar.firebase_219"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfR3Gnw8u1WaFlCjYqeNj1zf4DmdzLz0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569943030414:android:ae80e63ee6ce49996ae7df",
+        "android_client_info": {
+          "package_name": "com.athar.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfR3Gnw8u1WaFlCjYqeNj1zf4DmdzLz0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
